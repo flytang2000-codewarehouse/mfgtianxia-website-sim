@@ -1,0 +1,6 @@
+mfg-website/  # 本地主文件夹
+├── index.html       # 主页（含所有内容+静态表单）
+├── success.html     # 表单提交成功页
+├── css/
+│   └── style.css    # 基础样式（保证页面美观）
+└── images/          # 图片文件夹（logo.png、hero-bg.jpg等，可选）

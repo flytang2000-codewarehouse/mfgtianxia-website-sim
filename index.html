@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFG Tianxia - Precision CNC Machining</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- 字体图标（可选，美化样式） -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">MFG Tianxia</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cnc">CNC Machining</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Precision 5-Axis CNC Machining</h1>
+            <p>Ultra-precise impeller machining & industrial components</p>
+            <a href="#contact" class="btn">Get a Free Quote</a>
+            <img src="images/hero-bg.jpg" alt="CNC Machining Workshop" class="hero-img">
+        </div>
+    </section>
+
+    <!-- CNC Machining区域 -->
+    <section id="cnc" class="section">
+        <div class="container">
+            <h2>Our CNC Capabilities</h2>
+            <div class="cnc-content">
+                <p>We use state-of-the-art 5-axis machining centers to produce high-precision impellers, gears, and custom parts for aerospace, automotive, and industrial applications. Tolerance down to ±0.001mm.</p>
+                <img src="images/cnc-impeller.jpg" alt="5-axis CNC Machining Impeller" class="section-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services区域 -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-cards">
+                <div class="card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>5-Axis Machining</h3>
+                    <p>Complex 3D parts with no re-fixturing</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-industry"></i>
+                    <h3>Batch Production</h3>
+                    <p>High-volume, consistent quality</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Quality Testing</h3>
+                    <p>CMM inspection & material certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact区域（静态表单，Netlify可识别） -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p class="contact-desc">Get a free quote within 24 hours – share your project details below.</p>
+            
+            <!-- Netlify可识别的静态表单 -->
+            <form class="contact-form" name="mfg-contact-form" method="POST" netlify action="/success.html">
+                <!-- 必加：Netlify识别表单的隐藏字段 -->
+                <input type="hidden" name="form-name" value="mfg-contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="John Smith">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="john@company.com">
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Interested In *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="cnc">5-Axis CNC Machining</option>
+                        <option value="batch">Batch Production</option>
+                        <option value="custom">Custom Part Design</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Project Details *</label>
+                    <textarea id="message" name="message" required placeholder="Describe your project, quantity, timeline, etc."></textarea>
+                </div>
+                <button type="submit" class="btn submit-btn">Send Quote Request</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MFG Tianxia | Precision CNC Machining</p>
+        </div>
+    </footer>
+</body>
+</html>
