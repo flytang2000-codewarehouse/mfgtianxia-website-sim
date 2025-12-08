@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -909,9 +909,9 @@
                 <p>Ready to start your CNC machining, stamping mold, or desktop injection molding project? Contact our English-speaking team for a free quote within 24 hours. Share your drawings or specs, and we'll provide detailed pricing, lead times, and design feedback – no obligation.</p>
 
                 <!-- Netlify可识别的静态表单 -->
-               <form class="contact-form" name="mfg-contact-form" method="POST" netlify action="/success.html">
+              // <form class="contact-form" name="mfg-contact-form" method="POST" netlify action="/success.html">
                   <!-- 必加：Netlify识别表单的隐藏字段 -->
-                <input type="hidden" name="form-name" value="mfg-contact-form">
+               // <input type="hidden" name="form-name" value="mfg-contact-form">
 
 
             </div>
@@ -929,31 +929,35 @@
                     <span>Location: 4th Floor, Building A, No. 3 Yongbin Road, Tanzhou Town, Zhongshan City, Guangdong Province, China</span>
                 </div>
             </div>
-            <form class="contact-form">
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" class="form-control" placeholder="John Smith" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" class="form-control" placeholder="john@company.com" required>
-                </div>
-                <div class="form-group">
-                    <label for="service">Service Interested In</label>
-                    <select id="service" class="form-control" required>
-                        <option value="">Select a service</option>
-                        <option value="cnc">Precision CNC Machining</option>
-                        <option value="stamping">Stamping Molds & Production</option>
-                        <option value="injection">Desktop Injection Molding Machines</option>
-                        <option value="other">Other (please specify)</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label for="message">Your Requirements </label>
-                    <textarea id="message" class="form-control" placeholder="Please describe your project, quantity, timeline, and any specific requirements..." required></textarea>
-                </div>
-                <button type="submit" class="btn-primary">Send Free Quote Request</button>
-            </form>
+            <!-- 修改位置：联系表单区域 -->
+<form class="contact-form" action="/success.html" method="POST" data-netlify="true">
+    <!-- 添加Netlify隐藏字段 -->
+    <input type="hidden" name="form-name" value="contact-form">
+    
+    <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" class="form-control" placeholder="John Smith" required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" class="form-control" placeholder="john@company.com" required>
+    </div>
+    <div class="form-group">
+        <label for="service">Service Interested In</label>
+        <select id="service" name="service" class="form-control" required>
+            <option value="">Select a service</option>
+            <option value="cnc">Precision CNC Machining</option>
+            <option value="stamping">Stamping Molds & Production</option>
+            <option value="injection">Desktop Injection Molding Machines</option>
+            <option value="other">Other (please specify)</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="message">Your Requirements (or attach drawings)</label>
+        <textarea id="message" name="message" class="form-control" placeholder="Please describe your project, quantity, timeline, and any specific requirements..." required></textarea>
+    </div>
+    <button type="submit" class="btn-primary">Send Free Quote Request</button>
+</form>
         </div>
     </section>
 
